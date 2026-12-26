@@ -1,0 +1,22 @@
+Five important concepts that you will learn from this project.
+These are the concepts that connect the entire project.
+
+1. Data profiling: Understand source data before transforming it. Don't assume data is clean because its column name looks correct.
+
+2. Data quality: Validate completeness, uniqueness, validity, consistency and accuracy.
+
+3. Data integration: Identify matching business keys, standardize them, and combine related information without losing records.
+
+4. Dimensional modelling: Understand fact grain, dimensions, measures, primary keys, foreign keys and surrogate keys.
+
+5. Data lineage: Know where each Gold column originated. For example, customer country comes from ERP location, while customer name comes from CRM.
+
+
+
+
+We are using SCD 0   
+  we overwrite the old data using truncate
+
+We are using STAR schema 
+  For simple easy understanding
+  
